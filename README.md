@@ -13,16 +13,6 @@ We believe AI should not just answer. It should listen, learn, decide and grow �
 
 **Quoriva** is an AI that listens, learns, decides and grows.
 
-- Day 1: Listen before speaking
-- Day 2: Ask before assuming
-- Day 3: Teach to learn
-- Day 4: Set goals
-- Day 5: Plan, then execute
-- Day 6: Decide using Pros vs Cons
-- Day 7: Review and grow
-
-**Week 1: COMPLETE ✅ | 7/7 Days | 15 Lessons**
-
 👉 Check it out: [Fluent-Auto/Quoriva](https://github.com/Fluent-Auto/Quoriva)
 
 ### Our Principle
@@ -45,5 +35,3 @@ We are looking for people who love to learn and build.
 - ⭐ Star Quoriva if you like the idea
 - 💡 Open an Issue if you have an idea
 - 🤝 Join Fluent-Auto — Let's build together
-
-**Built with ❤️ in Bangladesh by Fluent-Auto**
