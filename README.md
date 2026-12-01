@@ -6,7 +6,7 @@
 
 ### Who are we?
 
-Fluent-Auto is a small team with a big dream — from Bangladesh to the world.
+FluentAuto is a small team with a big dream.
 We believe AI should not just answer. It should listen, learn, decide and grow — like a human.
 
 ### Our First Creation: Quoriva 🧠
