@@ -13,7 +13,7 @@ We believe AI should not just answer. It should listen, learn, decide and grow �
 
 **Quoriva** is an AI that listens, learns, decides and grows.
 
-👉 Check it out: [Fluent-Auto/Quoriva](https://github.com/Fluent-Auto/Quoriva)
+👉 Check it out: [FluentAuto/Quoriva](https://github.com/Fluent-Auto/Quoriva)
 
 ### Our Principle
 
